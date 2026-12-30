@@ -1,0 +1,3493 @@
+{
+  "sha256": "1a58d5ebd3049231d7c5b8856f030c55b19ca1fcc77316d7c84599a054ec64d7",
+  "blender": "5.0.0",
+  "bones": 43,
+  "bone_names": [
+    "Root",
+    "Hips",
+    "Spine",
+    "Chest",
+    "Neck",
+    "Head",
+    "Jaw",
+    "Clavicle.L",
+    "UpperArm.L",
+    "Forearm.L",
+    "Hand.L",
+    "Index1.L",
+    "Index2.L",
+    "Middle1.L",
+    "Middle2.L",
+    "Ring1.L",
+    "Ring2.L",
+    "Pinky1.L",
+    "Pinky2.L",
+    "Thumb1.L",
+    "Thumb2.L",
+    "Clavicle.R",
+    "UpperArm.R",
+    "Forearm.R",
+    "Hand.R",
+    "Index1.R",
+    "Index2.R",
+    "Middle1.R",
+    "Middle2.R",
+    "Ring1.R",
+    "Ring2.R",
+    "Pinky1.R",
+    "Pinky2.R",
+    "Thumb1.R",
+    "Thumb2.R",
+    "Thigh.L",
+    "Shin.L",
+    "Foot.L",
+    "Toe.L",
+    "Thigh.R",
+    "Shin.R",
+    "Foot.R",
+    "Toe.R"
+  ],
+  "actions": {
+    "BodyShapeKeys_ElbowFlexion": [
+      1.0,
+      61.0
+    ],
+    "ElbowFlexion_Check": [
+      1.0,
+      61.0
+    ],
+    "HeadShapeKeys_ElbowFlexion": [
+      1.0,
+      61.0
+    ],
+    "Sprint_Cycle": [
+      1.0,
+      25.0
+    ]
+  },
+  "assigned": "ElbowFlexion_Check",
+  "images": {
+    "JerseyTexture_Packed": true,
+    "TrackTexture_Packed": true
+  },
+  "libraries": [],
+  "weights": {
+    "ArmSleeve_L": {
+      "vertices": 2236,
+      "minimum": 0.9999999701976776,
+      "maximum": 1.0000000298023224,
+      "bad": 0
+    },
+    "ArmSleeve_R": {
+      "vertices": 2236,
+      "minimum": 0.9999999701976776,
+      "maximum": 1.0000000298023224,
+      "bad": 0
+    },
+    "Body": {
+      "vertices": 7732,
+      "minimum": 0.9999999701976776,
+      "maximum": 1.0000000298023224,
+      "bad": 0
+    },
+    "Hair": {
+      "vertices": 15444,
+      "minimum": 1.0,
+      "maximum": 1.0,
+      "bad": 0
+    },
+    "Head": {
+      "vertices": 25567,
+      "minimum": 0.9999999701976776,
+      "maximum": 1.0,
+      "bad": 0
+    },
+    "Jersey_Number27": {
+      "vertices": 5902,
+      "minimum": 0.9999999701976776,
+      "maximum": 1.0000000298023224,
+      "bad": 0
+    },
+    "RunningShoe_L": {
+      "vertices": 3902,
+      "minimum": 0.9999999701976776,
+      "maximum": 1.0000000298023224,
+      "bad": 0
+    },
+    "RunningShoe_R": {
+      "vertices": 3902,
+      "minimum": 0.9999999701976776,
+      "maximum": 1.0000000298023224,
+      "bad": 0
+    },
+    "Shorts": {
+      "vertices": 775,
+      "minimum": 0.9999999701976776,
+      "maximum": 1.0000000223517418,
+      "bad": 0
+    },
+    "SportsWatch_R": {
+      "vertices": 2218,
+      "minimum": 1.0,
+      "maximum": 1.0,
+      "bad": 0
+    },
+    "WristSweatband_L": {
+      "vertices": 360,
+      "minimum": 1.0,
+      "maximum": 1.0,
+      "bad": 0
+    }
+  },
+  "modifiers": {
+    "ArmSleeve_L": [
+      "ARMATURE",
+      "CORRECTIVE_SMOOTH",
+      "SOLIDIFY",
+      "SUBSURF",
+      "SHRINKWRAP"
+    ],
+    "ArmSleeve_R": [
+      "ARMATURE",
+      "CORRECTIVE_SMOOTH",
+      "SOLIDIFY",
+      "SUBSURF",
+      "SHRINKWRAP"
+    ],
+    "Body": [
+      "ARMATURE",
+      "CORRECTIVE_SMOOTH",
+      "SUBSURF"
+    ],
+    "Hair": [
+      "ARMATURE",
+      "SOLIDIFY",
+      "SUBSURF"
+    ],
+    "Head": [
+      "ARMATURE",
+      "CORRECTIVE_SMOOTH",
+      "SUBSURF"
+    ],
+    "Jersey_Number27": [
+      "ARMATURE",
+      "SOLIDIFY",
+      "SUBSURF",
+      "SHRINKWRAP"
+    ],
+    "RunningShoe_L": [
+      "ARMATURE",
+      "SUBSURF"
+    ],
+    "RunningShoe_R": [
+      "ARMATURE",
+      "SUBSURF"
+    ],
+    "Shorts": [
+      "ARMATURE",
+      "SOLIDIFY",
+      "SUBSURF",
+      "SHRINKWRAP"
+    ],
+    "SportsWatch_R": [
+      "ARMATURE",
+      "SOLIDIFY",
+      "SUBSURF",
+      "SHRINKWRAP"
+    ],
+    "WristSweatband_L": [
+      "ARMATURE",
+      "SOLIDIFY",
+      "SUBSURF",
+      "SHRINKWRAP"
+    ],
+    "Podium": [
+      "BEVEL",
+      "NODES"
+    ]
+  },
+  "keys_mm": {
+    "MuscleFlex_L": 9.4693,
+    "MuscleFlex_R": 9.4693,
+    "Breath": 8.4242,
+    "Smile": 9.5223,
+    "Frown": 7.9912,
+    "JawOpen": 16.7631,
+    "Blink_L": 16.9515,
+    "Blink_R": 16.9515,
+    "BrowRaise": 7.071,
+    "EffortGrimace": 5.6449
+  },
+  "cameras": [
+    "CAM_01_Hero",
+    "CAM_02_Front",
+    "CAM_03_Profile",
+    "CAM_04_Face",
+    "CAM_05_Elbow"
+  ],
+  "drivers": {
+    "smile": 9.3963,
+    "blink": 16.8638
+  },
+  "inspection": "Active action only. Final evaluated meshes versus Body, 61 viewport frames and five render-subdivision samples. Self intersections, hair and fingers excluded. Signed distances use nearest face normals.",
+  "frames": {
+    "1": {
+      "flexion_deg": {
+        "L": 6.46,
+        "R": 6.46
+      },
+      "vs_body": {
+        "ArmSleeve_L": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 8785,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 8.3909
+          },
+          "whole_sleeve": {
+            "samples": 17888,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 5.2329
+          }
+        },
+        "ArmSleeve_R": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 8785,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 8.3954
+          },
+          "whole_sleeve": {
+            "samples": 17888,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 5.2325
+          }
+        },
+        "Jersey_Number27": {
+          "overlap_pairs": 0
+        },
+        "Shorts": {
+          "overlap_pairs": 0
+        },
+        "WristSweatband_L": {
+          "overlap_pairs": 0,
+          "accessory": {
+            "samples": 2880,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 2.7076
+          }
+        },
+        "SportsWatch_R": {
+          "overlap_pairs": 0,
+          "accessory": {
+            "samples": 17892,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 2.4
+          }
+        }
+      },
+      "accessory_vs_sleeve": {
+        "WristSweatband_L": 0,
+        "SportsWatch_R": 0
+      },
+      "camera_bounds": {
+        "CAM_01_Hero": [
+          0.1885,
+          0.0443,
+          0.7946,
+          0.9308
+        ],
+        "CAM_02_Front": [
+          0.179,
+          0.0481,
+          0.821,
+          0.9256
+        ],
+        "CAM_03_Profile": [
+          0.3462,
+          0.0668,
+          0.6303,
+          0.9361
+        ]
+      }
+    },
+    "2": {
+      "flexion_deg": {
+        "L": 6.483,
+        "R": 6.767
+      },
+      "vs_body": {
+        "ArmSleeve_L": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 8785,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 8.3908
+          }
+        },
+        "ArmSleeve_R": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 8787,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 8.3942
+          }
+        },
+        "Jersey_Number27": {
+          "overlap_pairs": 0
+        },
+        "Shorts": {
+          "overlap_pairs": 0
+        },
+        "WristSweatband_L": {
+          "overlap_pairs": 0
+        },
+        "SportsWatch_R": {
+          "overlap_pairs": 0
+        }
+      },
+      "accessory_vs_sleeve": {
+        "WristSweatband_L": 0,
+        "SportsWatch_R": 0
+      }
+    },
+    "3": {
+      "flexion_deg": {
+        "L": 6.628,
+        "R": 7.675
+      },
+      "vs_body": {
+        "ArmSleeve_L": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 8785,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 8.39
+          }
+        },
+        "ArmSleeve_R": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 8791,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 8.3903
+          }
+        },
+        "Jersey_Number27": {
+          "overlap_pairs": 0
+        },
+        "Shorts": {
+          "overlap_pairs": 0
+        },
+        "WristSweatband_L": {
+          "overlap_pairs": 0
+        },
+        "SportsWatch_R": {
+          "overlap_pairs": 0
+        }
+      },
+      "accessory_vs_sleeve": {
+        "WristSweatband_L": 0,
+        "SportsWatch_R": 0
+      }
+    },
+    "4": {
+      "flexion_deg": {
+        "L": 7.017,
+        "R": 9.16
+      },
+      "vs_body": {
+        "ArmSleeve_L": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 8786,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 8.3879
+          }
+        },
+        "ArmSleeve_R": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 8796,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 8.3833
+          }
+        },
+        "Jersey_Number27": {
+          "overlap_pairs": 0
+        },
+        "Shorts": {
+          "overlap_pairs": 0
+        },
+        "WristSweatband_L": {
+          "overlap_pairs": 0
+        },
+        "SportsWatch_R": {
+          "overlap_pairs": 0
+        }
+      },
+      "accessory_vs_sleeve": {
+        "WristSweatband_L": 0,
+        "SportsWatch_R": 0
+      }
+    },
+    "5": {
+      "flexion_deg": {
+        "L": 7.781,
+        "R": 11.201
+      },
+      "vs_body": {
+        "ArmSleeve_L": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 8790,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 8.3838
+          }
+        },
+        "ArmSleeve_R": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 8802,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 8.3724
+          }
+        },
+        "Jersey_Number27": {
+          "overlap_pairs": 0
+        },
+        "Shorts": {
+          "overlap_pairs": 0
+        },
+        "WristSweatband_L": {
+          "overlap_pairs": 0
+        },
+        "SportsWatch_R": {
+          "overlap_pairs": 0
+        }
+      },
+      "accessory_vs_sleeve": {
+        "WristSweatband_L": 0,
+        "SportsWatch_R": 0
+      }
+    },
+    "6": {
+      "flexion_deg": {
+        "L": 9.065,
+        "R": 13.778
+      },
+      "vs_body": {
+        "ArmSleeve_L": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 8795,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 8.3765
+          }
+        },
+        "ArmSleeve_R": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 8814,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 8.3565
+          }
+        },
+        "Jersey_Number27": {
+          "overlap_pairs": 0
+        },
+        "Shorts": {
+          "overlap_pairs": 0
+        },
+        "WristSweatband_L": {
+          "overlap_pairs": 0
+        },
+        "SportsWatch_R": {
+          "overlap_pairs": 0
+        }
+      },
+      "accessory_vs_sleeve": {
+        "WristSweatband_L": 0,
+        "SportsWatch_R": 0
+      }
+    },
+    "7": {
+      "flexion_deg": {
+        "L": 11.023,
+        "R": 16.871
+      },
+      "vs_body": {
+        "ArmSleeve_L": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 8808,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 8.3643
+          }
+        },
+        "ArmSleeve_R": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 8831,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 8.3347
+          }
+        },
+        "Jersey_Number27": {
+          "overlap_pairs": 0
+        },
+        "Shorts": {
+          "overlap_pairs": 0
+        },
+        "WristSweatband_L": {
+          "overlap_pairs": 0
+        },
+        "SportsWatch_R": {
+          "overlap_pairs": 0
+        }
+      },
+      "accessory_vs_sleeve": {
+        "WristSweatband_L": 0,
+        "SportsWatch_R": 0
+      }
+    },
+    "8": {
+      "flexion_deg": {
+        "L": 13.8,
+        "R": 20.458
+      },
+      "vs_body": {
+        "ArmSleeve_L": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 8824,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 8.3451
+          }
+        },
+        "ArmSleeve_R": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 8850,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 8.3058
+          }
+        },
+        "Jersey_Number27": {
+          "overlap_pairs": 0
+        },
+        "Shorts": {
+          "overlap_pairs": 0
+        },
+        "WristSweatband_L": {
+          "overlap_pairs": 0
+        },
+        "SportsWatch_R": {
+          "overlap_pairs": 0
+        }
+      },
+      "accessory_vs_sleeve": {
+        "WristSweatband_L": 0,
+        "SportsWatch_R": 0
+      }
+    },
+    "9": {
+      "flexion_deg": {
+        "L": 17.532,
+        "R": 24.513
+      },
+      "vs_body": {
+        "ArmSleeve_L": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 8847,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 8.3159
+          }
+        },
+        "ArmSleeve_R": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 8882,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 8.2693
+          }
+        },
+        "Jersey_Number27": {
+          "overlap_pairs": 0
+        },
+        "Shorts": {
+          "overlap_pairs": 0
+        },
+        "WristSweatband_L": {
+          "overlap_pairs": 0
+        },
+        "SportsWatch_R": {
+          "overlap_pairs": 0
+        }
+      },
+      "accessory_vs_sleeve": {
+        "WristSweatband_L": 0,
+        "SportsWatch_R": 0
+      }
+    },
+    "10": {
+      "flexion_deg": {
+        "L": 22.16,
+        "R": 28.995
+      },
+      "vs_body": {
+        "ArmSleeve_L": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 8871,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 8.2747
+          }
+        },
+        "ArmSleeve_R": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 8919,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 8.2241
+          }
+        },
+        "Jersey_Number27": {
+          "overlap_pairs": 0
+        },
+        "Shorts": {
+          "overlap_pairs": 0
+        },
+        "WristSweatband_L": {
+          "overlap_pairs": 0
+        },
+        "SportsWatch_R": {
+          "overlap_pairs": 0
+        }
+      },
+      "accessory_vs_sleeve": {
+        "WristSweatband_L": 0,
+        "SportsWatch_R": 0
+      }
+    },
+    "11": {
+      "flexion_deg": {
+        "L": 27.544,
+        "R": 33.864
+      },
+      "vs_body": {
+        "ArmSleeve_L": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 8923,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 8.2208
+          }
+        },
+        "ArmSleeve_R": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 8955,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 8.1711
+          }
+        },
+        "Jersey_Number27": {
+          "overlap_pairs": 0
+        },
+        "Shorts": {
+          "overlap_pairs": 0
+        },
+        "WristSweatband_L": {
+          "overlap_pairs": 0
+        },
+        "SportsWatch_R": {
+          "overlap_pairs": 0
+        }
+      },
+      "accessory_vs_sleeve": {
+        "WristSweatband_L": 0,
+        "SportsWatch_R": 0
+      }
+    },
+    "12": {
+      "flexion_deg": {
+        "L": 33.564,
+        "R": 39.09
+      },
+      "vs_body": {
+        "ArmSleeve_L": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 8968,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 8.1546
+          }
+        },
+        "ArmSleeve_R": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 8996,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 8.1105
+          }
+        },
+        "Jersey_Number27": {
+          "overlap_pairs": 0
+        },
+        "Shorts": {
+          "overlap_pairs": 0
+        },
+        "WristSweatband_L": {
+          "overlap_pairs": 0
+        },
+        "SportsWatch_R": {
+          "overlap_pairs": 0
+        }
+      },
+      "accessory_vs_sleeve": {
+        "WristSweatband_L": 0,
+        "SportsWatch_R": 0
+      }
+    },
+    "13": {
+      "flexion_deg": {
+        "L": 40.131,
+        "R": 44.651
+      },
+      "vs_body": {
+        "ArmSleeve_L": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 9021,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 8.0772
+          }
+        },
+        "ArmSleeve_R": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 9035,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 8.0431
+          }
+        },
+        "Jersey_Number27": {
+          "overlap_pairs": 0
+        },
+        "Shorts": {
+          "overlap_pairs": 0
+        },
+        "WristSweatband_L": {
+          "overlap_pairs": 0
+        },
+        "SportsWatch_R": {
+          "overlap_pairs": 0
+        }
+      },
+      "accessory_vs_sleeve": {
+        "WristSweatband_L": 0,
+        "SportsWatch_R": 0
+      }
+    },
+    "14": {
+      "flexion_deg": {
+        "L": 47.187,
+        "R": 50.54
+      },
+      "vs_body": {
+        "ArmSleeve_L": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 9087,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 7.6385
+          }
+        },
+        "ArmSleeve_R": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 9103,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 7.5864
+          }
+        },
+        "Jersey_Number27": {
+          "overlap_pairs": 0
+        },
+        "Shorts": {
+          "overlap_pairs": 0
+        },
+        "WristSweatband_L": {
+          "overlap_pairs": 0
+        },
+        "SportsWatch_R": {
+          "overlap_pairs": 0
+        }
+      },
+      "accessory_vs_sleeve": {
+        "WristSweatband_L": 0,
+        "SportsWatch_R": 0
+      }
+    },
+    "15": {
+      "flexion_deg": {
+        "L": 54.712,
+        "R": 56.76
+      },
+      "vs_body": {
+        "ArmSleeve_L": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 9166,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 7.5627
+          }
+        },
+        "ArmSleeve_R": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 9190,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 7.5134
+          }
+        },
+        "Jersey_Number27": {
+          "overlap_pairs": 0
+        },
+        "Shorts": {
+          "overlap_pairs": 0
+        },
+        "WristSweatband_L": {
+          "overlap_pairs": 0
+        },
+        "SportsWatch_R": {
+          "overlap_pairs": 0
+        }
+      },
+      "accessory_vs_sleeve": {
+        "WristSweatband_L": 0,
+        "SportsWatch_R": 0
+      }
+    },
+    "16": {
+      "flexion_deg": {
+        "L": 62.73,
+        "R": 63.328
+      },
+      "vs_body": {
+        "ArmSleeve_L": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 9309,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 7.4776
+          },
+          "whole_sleeve": {
+            "samples": 17888,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 5.2185
+          }
+        },
+        "ArmSleeve_R": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 9294,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 7.4016
+          },
+          "whole_sleeve": {
+            "samples": 17888,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 5.2145
+          }
+        },
+        "Jersey_Number27": {
+          "overlap_pairs": 0
+        },
+        "Shorts": {
+          "overlap_pairs": 0
+        },
+        "WristSweatband_L": {
+          "overlap_pairs": 0,
+          "accessory": {
+            "samples": 2880,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 2.7075
+          }
+        },
+        "SportsWatch_R": {
+          "overlap_pairs": 0,
+          "accessory": {
+            "samples": 17892,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 2.3999
+          }
+        }
+      },
+      "accessory_vs_sleeve": {
+        "WristSweatband_L": 0,
+        "SportsWatch_R": 0
+      },
+      "camera_bounds": {
+        "CAM_01_Hero": [
+          0.2223,
+          0.0448,
+          0.7293,
+          0.9306
+        ],
+        "CAM_02_Front": [
+          0.2495,
+          0.0486,
+          0.8082,
+          0.926
+        ],
+        "CAM_03_Profile": [
+          0.3329,
+          0.0672,
+          0.6291,
+          0.9346
+        ]
+      }
+    },
+    "17": {
+      "flexion_deg": {
+        "L": 70.423,
+        "R": 70.245
+      },
+      "vs_body": {
+        "ArmSleeve_L": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 9394,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 7.3585
+          }
+        },
+        "ArmSleeve_R": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 9366,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 7.2834
+          }
+        },
+        "Jersey_Number27": {
+          "overlap_pairs": 0
+        },
+        "Shorts": {
+          "overlap_pairs": 0
+        },
+        "WristSweatband_L": {
+          "overlap_pairs": 0
+        },
+        "SportsWatch_R": {
+          "overlap_pairs": 0
+        }
+      },
+      "accessory_vs_sleeve": {
+        "WristSweatband_L": 0,
+        "SportsWatch_R": 0
+      }
+    },
+    "18": {
+      "flexion_deg": {
+        "L": 77.789,
+        "R": 77.384
+      },
+      "vs_body": {
+        "ArmSleeve_L": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 9470,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 7.2576
+          }
+        },
+        "ArmSleeve_R": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 9429,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 7.1652
+          }
+        },
+        "Jersey_Number27": {
+          "overlap_pairs": 0
+        },
+        "Shorts": {
+          "overlap_pairs": 0
+        },
+        "WristSweatband_L": {
+          "overlap_pairs": 0
+        },
+        "SportsWatch_R": {
+          "overlap_pairs": 0
+        }
+      },
+      "accessory_vs_sleeve": {
+        "WristSweatband_L": 0,
+        "SportsWatch_R": 0
+      }
+    },
+    "19": {
+      "flexion_deg": {
+        "L": 85.089,
+        "R": 84.375
+      },
+      "vs_body": {
+        "ArmSleeve_L": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 9565,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 6.7046
+          }
+        },
+        "ArmSleeve_R": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 9502,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 7.015
+          }
+        },
+        "Jersey_Number27": {
+          "overlap_pairs": 0
+        },
+        "Shorts": {
+          "overlap_pairs": 0
+        },
+        "WristSweatband_L": {
+          "overlap_pairs": 0
+        },
+        "SportsWatch_R": {
+          "overlap_pairs": 0
+        }
+      },
+      "accessory_vs_sleeve": {
+        "WristSweatband_L": 0,
+        "SportsWatch_R": 0
+      }
+    },
+    "20": {
+      "flexion_deg": {
+        "L": 92.034,
+        "R": 90.943
+      },
+      "vs_body": {
+        "ArmSleeve_L": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 9718,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 5.7535
+          }
+        },
+        "ArmSleeve_R": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 9652,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 6.1856
+          }
+        },
+        "Jersey_Number27": {
+          "overlap_pairs": 0
+        },
+        "Shorts": {
+          "overlap_pairs": 0
+        },
+        "WristSweatband_L": {
+          "overlap_pairs": 0
+        },
+        "SportsWatch_R": {
+          "overlap_pairs": 0
+        }
+      },
+      "accessory_vs_sleeve": {
+        "WristSweatband_L": 0,
+        "SportsWatch_R": 0
+      }
+    },
+    "21": {
+      "flexion_deg": {
+        "L": 98.287,
+        "R": 97.193
+      },
+      "vs_body": {
+        "ArmSleeve_L": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 9783,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 4.8268
+          }
+        },
+        "ArmSleeve_R": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 9742,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 5.3915
+          }
+        },
+        "Jersey_Number27": {
+          "overlap_pairs": 0
+        },
+        "Shorts": {
+          "overlap_pairs": 0
+        },
+        "WristSweatband_L": {
+          "overlap_pairs": 0
+        },
+        "SportsWatch_R": {
+          "overlap_pairs": 0
+        }
+      },
+      "accessory_vs_sleeve": {
+        "WristSweatband_L": 0,
+        "SportsWatch_R": 0
+      }
+    },
+    "22": {
+      "flexion_deg": {
+        "L": 103.519,
+        "R": 102.937
+      },
+      "vs_body": {
+        "ArmSleeve_L": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 9817,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 3.9795
+          }
+        },
+        "ArmSleeve_R": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 9789,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 4.6044
+          }
+        },
+        "Jersey_Number27": {
+          "overlap_pairs": 0
+        },
+        "Shorts": {
+          "overlap_pairs": 0
+        },
+        "WristSweatband_L": {
+          "overlap_pairs": 0
+        },
+        "SportsWatch_R": {
+          "overlap_pairs": 0
+        }
+      },
+      "accessory_vs_sleeve": {
+        "WristSweatband_L": 0,
+        "SportsWatch_R": 0
+      }
+    },
+    "23": {
+      "flexion_deg": {
+        "L": 107.434,
+        "R": 108.003
+      },
+      "vs_body": {
+        "ArmSleeve_L": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 9833,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 3.3027
+          }
+        },
+        "ArmSleeve_R": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 9823,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 3.8798
+          }
+        },
+        "Jersey_Number27": {
+          "overlap_pairs": 0
+        },
+        "Shorts": {
+          "overlap_pairs": 0
+        },
+        "WristSweatband_L": {
+          "overlap_pairs": 0
+        },
+        "SportsWatch_R": {
+          "overlap_pairs": 0
+        }
+      },
+      "accessory_vs_sleeve": {
+        "WristSweatband_L": 0,
+        "SportsWatch_R": 0
+      }
+    },
+    "24": {
+      "flexion_deg": {
+        "L": 109.776,
+        "R": 112.241
+      },
+      "vs_body": {
+        "ArmSleeve_L": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 9841,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 2.879
+          }
+        },
+        "ArmSleeve_R": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 9848,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 3.2877
+          }
+        },
+        "Jersey_Number27": {
+          "overlap_pairs": 0
+        },
+        "Shorts": {
+          "overlap_pairs": 0
+        },
+        "WristSweatband_L": {
+          "overlap_pairs": 0
+        },
+        "SportsWatch_R": {
+          "overlap_pairs": 0
+        }
+      },
+      "accessory_vs_sleeve": {
+        "WristSweatband_L": 0,
+        "SportsWatch_R": 0
+      }
+    },
+    "25": {
+      "flexion_deg": {
+        "L": 111.04,
+        "R": 115.603
+      },
+      "vs_body": {
+        "ArmSleeve_L": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 9852,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 2.6045
+          }
+        },
+        "ArmSleeve_R": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 9867,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 2.7878
+          }
+        },
+        "Jersey_Number27": {
+          "overlap_pairs": 0
+        },
+        "Shorts": {
+          "overlap_pairs": 0
+        },
+        "WristSweatband_L": {
+          "overlap_pairs": 0
+        },
+        "SportsWatch_R": {
+          "overlap_pairs": 0
+        }
+      },
+      "accessory_vs_sleeve": {
+        "WristSweatband_L": 0,
+        "SportsWatch_R": 0
+      }
+    },
+    "26": {
+      "flexion_deg": {
+        "L": 111.93,
+        "R": 118.2
+      },
+      "vs_body": {
+        "ArmSleeve_L": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 9862,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 2.4
+          }
+        },
+        "ArmSleeve_R": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 9888,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 2.4
+          }
+        },
+        "Jersey_Number27": {
+          "overlap_pairs": 0
+        },
+        "Shorts": {
+          "overlap_pairs": 0
+        },
+        "WristSweatband_L": {
+          "overlap_pairs": 0
+        },
+        "SportsWatch_R": {
+          "overlap_pairs": 0
+        }
+      },
+      "accessory_vs_sleeve": {
+        "WristSweatband_L": 0,
+        "SportsWatch_R": 0
+      }
+    },
+    "27": {
+      "flexion_deg": {
+        "L": 112.512,
+        "R": 120.127
+      },
+      "vs_body": {
+        "ArmSleeve_L": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 9870,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 2.4
+          }
+        },
+        "ArmSleeve_R": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 9909,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 2.4
+          }
+        },
+        "Jersey_Number27": {
+          "overlap_pairs": 0
+        },
+        "Shorts": {
+          "overlap_pairs": 0
+        },
+        "WristSweatband_L": {
+          "overlap_pairs": 0
+        },
+        "SportsWatch_R": {
+          "overlap_pairs": 0
+        }
+      },
+      "accessory_vs_sleeve": {
+        "WristSweatband_L": 0,
+        "SportsWatch_R": 0
+      }
+    },
+    "28": {
+      "flexion_deg": {
+        "L": 112.854,
+        "R": 121.475
+      },
+      "vs_body": {
+        "ArmSleeve_L": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 9872,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 2.4
+          }
+        },
+        "ArmSleeve_R": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 9917,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 2.4
+          }
+        },
+        "Jersey_Number27": {
+          "overlap_pairs": 0
+        },
+        "Shorts": {
+          "overlap_pairs": 0
+        },
+        "WristSweatband_L": {
+          "overlap_pairs": 0
+        },
+        "SportsWatch_R": {
+          "overlap_pairs": 0
+        }
+      },
+      "accessory_vs_sleeve": {
+        "WristSweatband_L": 0,
+        "SportsWatch_R": 0
+      }
+    },
+    "29": {
+      "flexion_deg": {
+        "L": 113.02,
+        "R": 122.334
+      },
+      "vs_body": {
+        "ArmSleeve_L": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 9873,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 2.4
+          }
+        },
+        "ArmSleeve_R": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 9927,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 2.3999
+          }
+        },
+        "Jersey_Number27": {
+          "overlap_pairs": 0
+        },
+        "Shorts": {
+          "overlap_pairs": 0
+        },
+        "WristSweatband_L": {
+          "overlap_pairs": 0
+        },
+        "SportsWatch_R": {
+          "overlap_pairs": 0
+        }
+      },
+      "accessory_vs_sleeve": {
+        "WristSweatband_L": 0,
+        "SportsWatch_R": 0
+      }
+    },
+    "30": {
+      "flexion_deg": {
+        "L": 113.074,
+        "R": 122.788
+      },
+      "vs_body": {
+        "ArmSleeve_L": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 9876,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 2.4
+          }
+        },
+        "ArmSleeve_R": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 9930,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 2.3999
+          }
+        },
+        "Jersey_Number27": {
+          "overlap_pairs": 0
+        },
+        "Shorts": {
+          "overlap_pairs": 0
+        },
+        "WristSweatband_L": {
+          "overlap_pairs": 0
+        },
+        "SportsWatch_R": {
+          "overlap_pairs": 0
+        }
+      },
+      "accessory_vs_sleeve": {
+        "WristSweatband_L": 0,
+        "SportsWatch_R": 0
+      }
+    },
+    "31": {
+      "flexion_deg": {
+        "L": 113.078,
+        "R": 122.921
+      },
+      "vs_body": {
+        "ArmSleeve_L": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 9876,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 2.4
+          },
+          "whole_sleeve": {
+            "samples": 17888,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 2.4
+          }
+        },
+        "ArmSleeve_R": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 9932,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 2.3999
+          },
+          "whole_sleeve": {
+            "samples": 17888,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 2.3999
+          }
+        },
+        "Jersey_Number27": {
+          "overlap_pairs": 0
+        },
+        "Shorts": {
+          "overlap_pairs": 0
+        },
+        "WristSweatband_L": {
+          "overlap_pairs": 0,
+          "accessory": {
+            "samples": 2880,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 2.7076
+          }
+        },
+        "SportsWatch_R": {
+          "overlap_pairs": 0,
+          "accessory": {
+            "samples": 17892,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 2.3999
+          }
+        }
+      },
+      "accessory_vs_sleeve": {
+        "WristSweatband_L": 0,
+        "SportsWatch_R": 0
+      },
+      "camera_bounds": {
+        "CAM_01_Hero": [
+          0.2886,
+          0.0458,
+          0.7139,
+          0.9253
+        ],
+        "CAM_02_Front": [
+          0.2644,
+          0.0496,
+          0.7464,
+          0.9212
+        ],
+        "CAM_03_Profile": [
+          0.3461,
+          0.0681,
+          0.6261,
+          0.928
+        ]
+      }
+    },
+    "32": {
+      "flexion_deg": {
+        "L": 113.078,
+        "R": 122.921
+      },
+      "vs_body": {
+        "ArmSleeve_L": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 9876,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 2.4
+          }
+        },
+        "ArmSleeve_R": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 9932,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 2.3999
+          }
+        },
+        "Jersey_Number27": {
+          "overlap_pairs": 0
+        },
+        "Shorts": {
+          "overlap_pairs": 0
+        },
+        "WristSweatband_L": {
+          "overlap_pairs": 0
+        },
+        "SportsWatch_R": {
+          "overlap_pairs": 0
+        }
+      },
+      "accessory_vs_sleeve": {
+        "WristSweatband_L": 0,
+        "SportsWatch_R": 0
+      }
+    },
+    "33": {
+      "flexion_deg": {
+        "L": 113.078,
+        "R": 122.921
+      },
+      "vs_body": {
+        "ArmSleeve_L": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 9876,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 2.4
+          }
+        },
+        "ArmSleeve_R": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 9932,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 2.3999
+          }
+        },
+        "Jersey_Number27": {
+          "overlap_pairs": 0
+        },
+        "Shorts": {
+          "overlap_pairs": 0
+        },
+        "WristSweatband_L": {
+          "overlap_pairs": 0
+        },
+        "SportsWatch_R": {
+          "overlap_pairs": 0
+        }
+      },
+      "accessory_vs_sleeve": {
+        "WristSweatband_L": 0,
+        "SportsWatch_R": 0
+      }
+    },
+    "34": {
+      "flexion_deg": {
+        "L": 113.078,
+        "R": 122.921
+      },
+      "vs_body": {
+        "ArmSleeve_L": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 9876,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 2.4
+          }
+        },
+        "ArmSleeve_R": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 9932,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 2.3999
+          }
+        },
+        "Jersey_Number27": {
+          "overlap_pairs": 0
+        },
+        "Shorts": {
+          "overlap_pairs": 0
+        },
+        "WristSweatband_L": {
+          "overlap_pairs": 0
+        },
+        "SportsWatch_R": {
+          "overlap_pairs": 0
+        }
+      },
+      "accessory_vs_sleeve": {
+        "WristSweatband_L": 0,
+        "SportsWatch_R": 0
+      }
+    },
+    "35": {
+      "flexion_deg": {
+        "L": 113.078,
+        "R": 122.921
+      },
+      "vs_body": {
+        "ArmSleeve_L": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 9876,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 2.4
+          }
+        },
+        "ArmSleeve_R": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 9932,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 2.3999
+          }
+        },
+        "Jersey_Number27": {
+          "overlap_pairs": 0
+        },
+        "Shorts": {
+          "overlap_pairs": 0
+        },
+        "WristSweatband_L": {
+          "overlap_pairs": 0
+        },
+        "SportsWatch_R": {
+          "overlap_pairs": 0
+        }
+      },
+      "accessory_vs_sleeve": {
+        "WristSweatband_L": 0,
+        "SportsWatch_R": 0
+      }
+    },
+    "36": {
+      "flexion_deg": {
+        "L": 113.078,
+        "R": 122.921
+      },
+      "vs_body": {
+        "ArmSleeve_L": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 9876,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 2.4
+          }
+        },
+        "ArmSleeve_R": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 9932,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 2.3999
+          }
+        },
+        "Jersey_Number27": {
+          "overlap_pairs": 0
+        },
+        "Shorts": {
+          "overlap_pairs": 0
+        },
+        "WristSweatband_L": {
+          "overlap_pairs": 0
+        },
+        "SportsWatch_R": {
+          "overlap_pairs": 0
+        }
+      },
+      "accessory_vs_sleeve": {
+        "WristSweatband_L": 0,
+        "SportsWatch_R": 0
+      }
+    },
+    "37": {
+      "flexion_deg": {
+        "L": 113.078,
+        "R": 122.921
+      },
+      "vs_body": {
+        "ArmSleeve_L": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 9876,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 2.4
+          }
+        },
+        "ArmSleeve_R": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 9932,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 2.3999
+          }
+        },
+        "Jersey_Number27": {
+          "overlap_pairs": 0
+        },
+        "Shorts": {
+          "overlap_pairs": 0
+        },
+        "WristSweatband_L": {
+          "overlap_pairs": 0
+        },
+        "SportsWatch_R": {
+          "overlap_pairs": 0
+        }
+      },
+      "accessory_vs_sleeve": {
+        "WristSweatband_L": 0,
+        "SportsWatch_R": 0
+      }
+    },
+    "38": {
+      "flexion_deg": {
+        "L": 113.078,
+        "R": 122.921
+      },
+      "vs_body": {
+        "ArmSleeve_L": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 9876,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 2.4
+          }
+        },
+        "ArmSleeve_R": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 9932,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 2.3999
+          }
+        },
+        "Jersey_Number27": {
+          "overlap_pairs": 0
+        },
+        "Shorts": {
+          "overlap_pairs": 0
+        },
+        "WristSweatband_L": {
+          "overlap_pairs": 0
+        },
+        "SportsWatch_R": {
+          "overlap_pairs": 0
+        }
+      },
+      "accessory_vs_sleeve": {
+        "WristSweatband_L": 0,
+        "SportsWatch_R": 0
+      }
+    },
+    "39": {
+      "flexion_deg": {
+        "L": 113.078,
+        "R": 122.921
+      },
+      "vs_body": {
+        "ArmSleeve_L": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 9876,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 2.4
+          }
+        },
+        "ArmSleeve_R": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 9932,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 2.3999
+          }
+        },
+        "Jersey_Number27": {
+          "overlap_pairs": 0
+        },
+        "Shorts": {
+          "overlap_pairs": 0
+        },
+        "WristSweatband_L": {
+          "overlap_pairs": 0
+        },
+        "SportsWatch_R": {
+          "overlap_pairs": 0
+        }
+      },
+      "accessory_vs_sleeve": {
+        "WristSweatband_L": 0,
+        "SportsWatch_R": 0
+      }
+    },
+    "40": {
+      "flexion_deg": {
+        "L": 113.078,
+        "R": 122.921
+      },
+      "vs_body": {
+        "ArmSleeve_L": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 9876,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 2.4
+          }
+        },
+        "ArmSleeve_R": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 9932,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 2.3999
+          }
+        },
+        "Jersey_Number27": {
+          "overlap_pairs": 0
+        },
+        "Shorts": {
+          "overlap_pairs": 0
+        },
+        "WristSweatband_L": {
+          "overlap_pairs": 0
+        },
+        "SportsWatch_R": {
+          "overlap_pairs": 0
+        }
+      },
+      "accessory_vs_sleeve": {
+        "WristSweatband_L": 0,
+        "SportsWatch_R": 0
+      }
+    },
+    "41": {
+      "flexion_deg": {
+        "L": 113.078,
+        "R": 122.921
+      },
+      "vs_body": {
+        "ArmSleeve_L": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 9876,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 2.4
+          }
+        },
+        "ArmSleeve_R": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 9932,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 2.3999
+          }
+        },
+        "Jersey_Number27": {
+          "overlap_pairs": 0
+        },
+        "Shorts": {
+          "overlap_pairs": 0
+        },
+        "WristSweatband_L": {
+          "overlap_pairs": 0
+        },
+        "SportsWatch_R": {
+          "overlap_pairs": 0
+        }
+      },
+      "accessory_vs_sleeve": {
+        "WristSweatband_L": 0,
+        "SportsWatch_R": 0
+      }
+    },
+    "42": {
+      "flexion_deg": {
+        "L": 113.078,
+        "R": 122.921
+      },
+      "vs_body": {
+        "ArmSleeve_L": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 9876,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 2.4
+          }
+        },
+        "ArmSleeve_R": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 9932,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 2.3999
+          }
+        },
+        "Jersey_Number27": {
+          "overlap_pairs": 0
+        },
+        "Shorts": {
+          "overlap_pairs": 0
+        },
+        "WristSweatband_L": {
+          "overlap_pairs": 0
+        },
+        "SportsWatch_R": {
+          "overlap_pairs": 0
+        }
+      },
+      "accessory_vs_sleeve": {
+        "WristSweatband_L": 0,
+        "SportsWatch_R": 0
+      }
+    },
+    "43": {
+      "flexion_deg": {
+        "L": 113.078,
+        "R": 122.921
+      },
+      "vs_body": {
+        "ArmSleeve_L": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 9876,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 2.4
+          },
+          "whole_sleeve": {
+            "samples": 17888,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 2.4
+          }
+        },
+        "ArmSleeve_R": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 9932,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 2.3999
+          },
+          "whole_sleeve": {
+            "samples": 17888,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 2.3999
+          }
+        },
+        "Jersey_Number27": {
+          "overlap_pairs": 0
+        },
+        "Shorts": {
+          "overlap_pairs": 0
+        },
+        "WristSweatband_L": {
+          "overlap_pairs": 0,
+          "accessory": {
+            "samples": 2880,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 2.7076
+          }
+        },
+        "SportsWatch_R": {
+          "overlap_pairs": 0,
+          "accessory": {
+            "samples": 17892,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 2.3999
+          }
+        }
+      },
+      "accessory_vs_sleeve": {
+        "WristSweatband_L": 0,
+        "SportsWatch_R": 0
+      },
+      "camera_bounds": {
+        "CAM_01_Hero": [
+          0.2886,
+          0.0458,
+          0.7139,
+          0.9253
+        ],
+        "CAM_02_Front": [
+          0.2644,
+          0.0496,
+          0.7464,
+          0.9212
+        ],
+        "CAM_03_Profile": [
+          0.3461,
+          0.0681,
+          0.6261,
+          0.928
+        ]
+      }
+    },
+    "44": {
+      "flexion_deg": {
+        "L": 112.333,
+        "R": 121.944
+      },
+      "vs_body": {
+        "ArmSleeve_L": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 9868,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 2.4
+          }
+        },
+        "ArmSleeve_R": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 9922,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 2.3999
+          }
+        },
+        "Jersey_Number27": {
+          "overlap_pairs": 0
+        },
+        "Shorts": {
+          "overlap_pairs": 0
+        },
+        "WristSweatband_L": {
+          "overlap_pairs": 0
+        },
+        "SportsWatch_R": {
+          "overlap_pairs": 0
+        }
+      },
+      "accessory_vs_sleeve": {
+        "WristSweatband_L": 0,
+        "SportsWatch_R": 0
+      }
+    },
+    "45": {
+      "flexion_deg": {
+        "L": 110.217,
+        "R": 119.186
+      },
+      "vs_body": {
+        "ArmSleeve_L": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 9847,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 2.5981
+          }
+        },
+        "ArmSleeve_R": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 9894,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 2.3999
+          }
+        },
+        "Jersey_Number27": {
+          "overlap_pairs": 0
+        },
+        "Shorts": {
+          "overlap_pairs": 0
+        },
+        "WristSweatband_L": {
+          "overlap_pairs": 0
+        },
+        "SportsWatch_R": {
+          "overlap_pairs": 0
+        }
+      },
+      "accessory_vs_sleeve": {
+        "WristSweatband_L": 0,
+        "SportsWatch_R": 0
+      }
+    },
+    "46": {
+      "flexion_deg": {
+        "L": 106.899,
+        "R": 114.891
+      },
+      "vs_body": {
+        "ArmSleeve_L": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 9828,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 3.1478
+          }
+        },
+        "ArmSleeve_R": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 9859,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 2.877
+          }
+        },
+        "Jersey_Number27": {
+          "overlap_pairs": 0
+        },
+        "Shorts": {
+          "overlap_pairs": 0
+        },
+        "WristSweatband_L": {
+          "overlap_pairs": 0
+        },
+        "SportsWatch_R": {
+          "overlap_pairs": 0
+        }
+      },
+      "accessory_vs_sleeve": {
+        "WristSweatband_L": 0,
+        "SportsWatch_R": 0
+      }
+    },
+    "47": {
+      "flexion_deg": {
+        "L": 102.561,
+        "R": 109.297
+      },
+      "vs_body": {
+        "ArmSleeve_L": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 9808,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 3.8595
+          }
+        },
+        "ArmSleeve_R": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 9829,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 3.6744
+          }
+        },
+        "Jersey_Number27": {
+          "overlap_pairs": 0
+        },
+        "Shorts": {
+          "overlap_pairs": 0
+        },
+        "WristSweatband_L": {
+          "overlap_pairs": 0
+        },
+        "SportsWatch_R": {
+          "overlap_pairs": 0
+        }
+      },
+      "accessory_vs_sleeve": {
+        "WristSweatband_L": 0,
+        "SportsWatch_R": 0
+      }
+    },
+    "48": {
+      "flexion_deg": {
+        "L": 97.403,
+        "R": 102.656
+      },
+      "vs_body": {
+        "ArmSleeve_L": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 9777,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 4.7386
+          }
+        },
+        "ArmSleeve_R": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 9785,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 4.6142
+          }
+        },
+        "Jersey_Number27": {
+          "overlap_pairs": 0
+        },
+        "Shorts": {
+          "overlap_pairs": 0
+        },
+        "WristSweatband_L": {
+          "overlap_pairs": 0
+        },
+        "SportsWatch_R": {
+          "overlap_pairs": 0
+        }
+      },
+      "accessory_vs_sleeve": {
+        "WristSweatband_L": 0,
+        "SportsWatch_R": 0
+      }
+    },
+    "49": {
+      "flexion_deg": {
+        "L": 91.609,
+        "R": 95.231
+      },
+      "vs_body": {
+        "ArmSleeve_L": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 9713,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 5.6264
+          }
+        },
+        "ArmSleeve_R": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 9723,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 5.5776
+          }
+        },
+        "Jersey_Number27": {
+          "overlap_pairs": 0
+        },
+        "Shorts": {
+          "overlap_pairs": 0
+        },
+        "WristSweatband_L": {
+          "overlap_pairs": 0
+        },
+        "SportsWatch_R": {
+          "overlap_pairs": 0
+        }
+      },
+      "accessory_vs_sleeve": {
+        "WristSweatband_L": 0,
+        "SportsWatch_R": 0
+      }
+    },
+    "50": {
+      "flexion_deg": {
+        "L": 85.301,
+        "R": 87.277
+      },
+      "vs_body": {
+        "ArmSleeve_L": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 9570,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 6.5512
+          }
+        },
+        "ArmSleeve_R": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 9553,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 6.5922
+          }
+        },
+        "Jersey_Number27": {
+          "overlap_pairs": 0
+        },
+        "Shorts": {
+          "overlap_pairs": 0
+        },
+        "WristSweatband_L": {
+          "overlap_pairs": 0
+        },
+        "SportsWatch_R": {
+          "overlap_pairs": 0
+        }
+      },
+      "accessory_vs_sleeve": {
+        "WristSweatband_L": 0,
+        "SportsWatch_R": 0
+      }
+    },
+    "51": {
+      "flexion_deg": {
+        "L": 78.49,
+        "R": 78.82
+      },
+      "vs_body": {
+        "ArmSleeve_L": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 9474,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 7.2241
+          }
+        },
+        "ArmSleeve_R": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 9444,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 7.1426
+          }
+        },
+        "Jersey_Number27": {
+          "overlap_pairs": 0
+        },
+        "Shorts": {
+          "overlap_pairs": 0
+        },
+        "WristSweatband_L": {
+          "overlap_pairs": 0
+        },
+        "SportsWatch_R": {
+          "overlap_pairs": 0
+        }
+      },
+      "accessory_vs_sleeve": {
+        "WristSweatband_L": 0,
+        "SportsWatch_R": 0
+      }
+    },
+    "52": {
+      "flexion_deg": {
+        "L": 71.053,
+        "R": 69.757
+      },
+      "vs_body": {
+        "ArmSleeve_L": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 9396,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 7.3467
+          }
+        },
+        "ArmSleeve_R": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 9359,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 7.2919
+          }
+        },
+        "Jersey_Number27": {
+          "overlap_pairs": 0
+        },
+        "Shorts": {
+          "overlap_pairs": 0
+        },
+        "WristSweatband_L": {
+          "overlap_pairs": 0
+        },
+        "SportsWatch_R": {
+          "overlap_pairs": 0
+        }
+      },
+      "accessory_vs_sleeve": {
+        "WristSweatband_L": 0,
+        "SportsWatch_R": 0
+      }
+    },
+    "53": {
+      "flexion_deg": {
+        "L": 62.492,
+        "R": 60.498
+      },
+      "vs_body": {
+        "ArmSleeve_L": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 9306,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 7.485
+          }
+        },
+        "ArmSleeve_R": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 9240,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 7.4508
+          }
+        },
+        "Jersey_Number27": {
+          "overlap_pairs": 0
+        },
+        "Shorts": {
+          "overlap_pairs": 0
+        },
+        "WristSweatband_L": {
+          "overlap_pairs": 0
+        },
+        "SportsWatch_R": {
+          "overlap_pairs": 0
+        }
+      },
+      "accessory_vs_sleeve": {
+        "WristSweatband_L": 0,
+        "SportsWatch_R": 0
+      }
+    },
+    "54": {
+      "flexion_deg": {
+        "L": 52.744,
+        "R": 51.041
+      },
+      "vs_body": {
+        "ArmSleeve_L": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 9132,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 7.5869
+          }
+        },
+        "ArmSleeve_R": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 9107,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 7.5818
+          }
+        },
+        "Jersey_Number27": {
+          "overlap_pairs": 0
+        },
+        "Shorts": {
+          "overlap_pairs": 0
+        },
+        "WristSweatband_L": {
+          "overlap_pairs": 0
+        },
+        "SportsWatch_R": {
+          "overlap_pairs": 0
+        }
+      },
+      "accessory_vs_sleeve": {
+        "WristSweatband_L": 0,
+        "SportsWatch_R": 0
+      }
+    },
+    "55": {
+      "flexion_deg": {
+        "L": 42.903,
+        "R": 41.609
+      },
+      "vs_body": {
+        "ArmSleeve_L": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 9044,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 8.0477
+          }
+        },
+        "ArmSleeve_R": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 9011,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 8.0814
+          }
+        },
+        "Jersey_Number27": {
+          "overlap_pairs": 0
+        },
+        "Shorts": {
+          "overlap_pairs": 0
+        },
+        "WristSweatband_L": {
+          "overlap_pairs": 0
+        },
+        "SportsWatch_R": {
+          "overlap_pairs": 0
+        }
+      },
+      "accessory_vs_sleeve": {
+        "WristSweatband_L": 0,
+        "SportsWatch_R": 0
+      }
+    },
+    "56": {
+      "flexion_deg": {
+        "L": 33.362,
+        "R": 32.528
+      },
+      "vs_body": {
+        "ArmSleeve_L": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 8970,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 8.1601
+          }
+        },
+        "ArmSleeve_R": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 8939,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 8.1871
+          }
+        },
+        "Jersey_Number27": {
+          "overlap_pairs": 0
+        },
+        "Shorts": {
+          "overlap_pairs": 0
+        },
+        "WristSweatband_L": {
+          "overlap_pairs": 0
+        },
+        "SportsWatch_R": {
+          "overlap_pairs": 0
+        }
+      },
+      "accessory_vs_sleeve": {
+        "WristSweatband_L": 0,
+        "SportsWatch_R": 0
+      }
+    },
+    "57": {
+      "flexion_deg": {
+        "L": 24.585,
+        "R": 24.189
+      },
+      "vs_body": {
+        "ArmSleeve_L": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 8893,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 8.2531
+          }
+        },
+        "ArmSleeve_R": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 8877,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 8.2731
+          }
+        },
+        "Jersey_Number27": {
+          "overlap_pairs": 0
+        },
+        "Shorts": {
+          "overlap_pairs": 0
+        },
+        "WristSweatband_L": {
+          "overlap_pairs": 0
+        },
+        "SportsWatch_R": {
+          "overlap_pairs": 0
+        }
+      },
+      "accessory_vs_sleeve": {
+        "WristSweatband_L": 0,
+        "SportsWatch_R": 0
+      }
+    },
+    "58": {
+      "flexion_deg": {
+        "L": 17.063,
+        "R": 17.011
+      },
+      "vs_body": {
+        "ArmSleeve_L": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 8847,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 8.3208
+          }
+        },
+        "ArmSleeve_R": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 8832,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 8.3341
+          }
+        },
+        "Jersey_Number27": {
+          "overlap_pairs": 0
+        },
+        "Shorts": {
+          "overlap_pairs": 0
+        },
+        "WristSweatband_L": {
+          "overlap_pairs": 0
+        },
+        "SportsWatch_R": {
+          "overlap_pairs": 0
+        }
+      },
+      "accessory_vs_sleeve": {
+        "WristSweatband_L": 0,
+        "SportsWatch_R": 0
+      }
+    },
+    "59": {
+      "flexion_deg": {
+        "L": 11.282,
+        "R": 11.405
+      },
+      "vs_body": {
+        "ArmSleeve_L": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 8813,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 8.3631
+          }
+        },
+        "ArmSleeve_R": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 8802,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 8.3714
+          }
+        },
+        "Jersey_Number27": {
+          "overlap_pairs": 0
+        },
+        "Shorts": {
+          "overlap_pairs": 0
+        },
+        "WristSweatband_L": {
+          "overlap_pairs": 0
+        },
+        "SportsWatch_R": {
+          "overlap_pairs": 0
+        }
+      },
+      "accessory_vs_sleeve": {
+        "WristSweatband_L": 0,
+        "SportsWatch_R": 0
+      }
+    },
+    "60": {
+      "flexion_deg": {
+        "L": 7.674,
+        "R": 7.761
+      },
+      "vs_body": {
+        "ArmSleeve_L": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 8789,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 8.3846
+          }
+        },
+        "ArmSleeve_R": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 8791,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 8.39
+          }
+        },
+        "Jersey_Number27": {
+          "overlap_pairs": 0
+        },
+        "Shorts": {
+          "overlap_pairs": 0
+        },
+        "WristSweatband_L": {
+          "overlap_pairs": 0
+        },
+        "SportsWatch_R": {
+          "overlap_pairs": 0
+        }
+      },
+      "accessory_vs_sleeve": {
+        "WristSweatband_L": 0,
+        "SportsWatch_R": 0
+      }
+    },
+    "61": {
+      "flexion_deg": {
+        "L": 6.46,
+        "R": 6.46
+      },
+      "vs_body": {
+        "ArmSleeve_L": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 8785,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 8.3909
+          },
+          "whole_sleeve": {
+            "samples": 17888,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 5.2329
+          }
+        },
+        "ArmSleeve_R": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 8785,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 8.3954
+          },
+          "whole_sleeve": {
+            "samples": 17888,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 5.2325
+          }
+        },
+        "Jersey_Number27": {
+          "overlap_pairs": 0
+        },
+        "Shorts": {
+          "overlap_pairs": 0
+        },
+        "WristSweatband_L": {
+          "overlap_pairs": 0,
+          "accessory": {
+            "samples": 2880,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 2.7076
+          }
+        },
+        "SportsWatch_R": {
+          "overlap_pairs": 0,
+          "accessory": {
+            "samples": 17892,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 2.4
+          }
+        }
+      },
+      "accessory_vs_sleeve": {
+        "WristSweatband_L": 0,
+        "SportsWatch_R": 0
+      },
+      "camera_bounds": {
+        "CAM_01_Hero": [
+          0.1885,
+          0.0443,
+          0.7946,
+          0.9308
+        ],
+        "CAM_02_Front": [
+          0.179,
+          0.0481,
+          0.821,
+          0.9256
+        ],
+        "CAM_03_Profile": [
+          0.3462,
+          0.0668,
+          0.6303,
+          0.9361
+        ]
+      }
+    }
+  },
+  "detail": {
+    "1": {
+      "flexion_deg": {
+        "L": 6.46,
+        "R": 6.46
+      },
+      "vs_body": {
+        "ArmSleeve_L": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 35151,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 8.3644
+          },
+          "whole_sleeve": {
+            "samples": 71552,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 5.2074
+          }
+        },
+        "ArmSleeve_R": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 35153,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 8.369
+          },
+          "whole_sleeve": {
+            "samples": 71552,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 5.2072
+          }
+        },
+        "Jersey_Number27": {
+          "overlap_pairs": 0
+        },
+        "Shorts": {
+          "overlap_pairs": 0
+        },
+        "WristSweatband_L": {
+          "overlap_pairs": 0,
+          "accessory": {
+            "samples": 11520,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 2.6831
+          }
+        },
+        "SportsWatch_R": {
+          "overlap_pairs": 0,
+          "accessory": {
+            "samples": 71556,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 2.4
+          }
+        }
+      },
+      "accessory_vs_sleeve": {
+        "WristSweatband_L": 0,
+        "SportsWatch_R": 0
+      },
+      "camera_bounds": {
+        "CAM_01_Hero": [
+          0.1885,
+          0.0443,
+          0.7946,
+          0.9308
+        ],
+        "CAM_02_Front": [
+          0.179,
+          0.0481,
+          0.821,
+          0.9256
+        ],
+        "CAM_03_Profile": [
+          0.3462,
+          0.0668,
+          0.6303,
+          0.9362
+        ]
+      }
+    },
+    "16": {
+      "flexion_deg": {
+        "L": 62.73,
+        "R": 63.328
+      },
+      "vs_body": {
+        "ArmSleeve_L": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 37172,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 7.3713
+          },
+          "whole_sleeve": {
+            "samples": 71552,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 5.1991
+          }
+        },
+        "ArmSleeve_R": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 37094,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 7.3948
+          },
+          "whole_sleeve": {
+            "samples": 71552,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 5.1955
+          }
+        },
+        "Jersey_Number27": {
+          "overlap_pairs": 0
+        },
+        "Shorts": {
+          "overlap_pairs": 0
+        },
+        "WristSweatband_L": {
+          "overlap_pairs": 0,
+          "accessory": {
+            "samples": 11520,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 2.6832
+          }
+        },
+        "SportsWatch_R": {
+          "overlap_pairs": 0,
+          "accessory": {
+            "samples": 71556,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 2.3999
+          }
+        }
+      },
+      "accessory_vs_sleeve": {
+        "WristSweatband_L": 0,
+        "SportsWatch_R": 0
+      },
+      "camera_bounds": {
+        "CAM_01_Hero": [
+          0.2222,
+          0.0448,
+          0.7293,
+          0.9306
+        ],
+        "CAM_02_Front": [
+          0.2494,
+          0.0486,
+          0.8083,
+          0.926
+        ],
+        "CAM_03_Profile": [
+          0.3328,
+          0.0672,
+          0.6292,
+          0.9346
+        ]
+      }
+    },
+    "31": {
+      "flexion_deg": {
+        "L": 113.078,
+        "R": 122.921
+      },
+      "vs_body": {
+        "ArmSleeve_L": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 39677,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 2.3998
+          },
+          "whole_sleeve": {
+            "samples": 71552,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 2.3998
+          }
+        },
+        "ArmSleeve_R": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 39857,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 2.3999
+          },
+          "whole_sleeve": {
+            "samples": 71552,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 2.3999
+          }
+        },
+        "Jersey_Number27": {
+          "overlap_pairs": 0
+        },
+        "Shorts": {
+          "overlap_pairs": 0
+        },
+        "WristSweatband_L": {
+          "overlap_pairs": 0,
+          "accessory": {
+            "samples": 11520,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 2.6832
+          }
+        },
+        "SportsWatch_R": {
+          "overlap_pairs": 0,
+          "accessory": {
+            "samples": 71556,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 2.3996
+          }
+        }
+      },
+      "accessory_vs_sleeve": {
+        "WristSweatband_L": 0,
+        "SportsWatch_R": 0
+      },
+      "camera_bounds": {
+        "CAM_01_Hero": [
+          0.2886,
+          0.0458,
+          0.7139,
+          0.9253
+        ],
+        "CAM_02_Front": [
+          0.2644,
+          0.0496,
+          0.7464,
+          0.9212
+        ],
+        "CAM_03_Profile": [
+          0.3461,
+          0.0681,
+          0.6261,
+          0.9281
+        ]
+      }
+    },
+    "43": {
+      "flexion_deg": {
+        "L": 113.078,
+        "R": 122.921
+      },
+      "vs_body": {
+        "ArmSleeve_L": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 39677,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 2.3998
+          },
+          "whole_sleeve": {
+            "samples": 71552,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 2.3998
+          }
+        },
+        "ArmSleeve_R": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 39857,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 2.3999
+          },
+          "whole_sleeve": {
+            "samples": 71552,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 2.3999
+          }
+        },
+        "Jersey_Number27": {
+          "overlap_pairs": 0
+        },
+        "Shorts": {
+          "overlap_pairs": 0
+        },
+        "WristSweatband_L": {
+          "overlap_pairs": 0,
+          "accessory": {
+            "samples": 11520,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 2.6832
+          }
+        },
+        "SportsWatch_R": {
+          "overlap_pairs": 0,
+          "accessory": {
+            "samples": 71556,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 2.3996
+          }
+        }
+      },
+      "accessory_vs_sleeve": {
+        "WristSweatband_L": 0,
+        "SportsWatch_R": 0
+      },
+      "camera_bounds": {
+        "CAM_01_Hero": [
+          0.2886,
+          0.0458,
+          0.7139,
+          0.9253
+        ],
+        "CAM_02_Front": [
+          0.2644,
+          0.0496,
+          0.7464,
+          0.9212
+        ],
+        "CAM_03_Profile": [
+          0.3461,
+          0.0681,
+          0.6261,
+          0.9281
+        ]
+      }
+    },
+    "61": {
+      "flexion_deg": {
+        "L": 6.46,
+        "R": 6.46
+      },
+      "vs_body": {
+        "ArmSleeve_L": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 35151,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 8.3644
+          },
+          "whole_sleeve": {
+            "samples": 71552,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 5.2074
+          }
+        },
+        "ArmSleeve_R": {
+          "overlap_pairs": 0,
+          "elbow": {
+            "samples": 35153,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 8.369
+          },
+          "whole_sleeve": {
+            "samples": 71552,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 5.2072
+          }
+        },
+        "Jersey_Number27": {
+          "overlap_pairs": 0
+        },
+        "Shorts": {
+          "overlap_pairs": 0
+        },
+        "WristSweatband_L": {
+          "overlap_pairs": 0,
+          "accessory": {
+            "samples": 11520,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 2.6831
+          }
+        },
+        "SportsWatch_R": {
+          "overlap_pairs": 0,
+          "accessory": {
+            "samples": 71556,
+            "negative": 0,
+            "below_minus_0_5mm": 0,
+            "minimum_mm": 2.4
+          }
+        }
+      },
+      "accessory_vs_sleeve": {
+        "WristSweatband_L": 0,
+        "SportsWatch_R": 0
+      },
+      "camera_bounds": {
+        "CAM_01_Hero": [
+          0.1885,
+          0.0443,
+          0.7946,
+          0.9308
+        ],
+        "CAM_02_Front": [
+          0.179,
+          0.0481,
+          0.821,
+          0.9256
+        ],
+        "CAM_03_Profile": [
+          0.3462,
+          0.0668,
+          0.6303,
+          0.9362
+        ]
+      }
+    }
+  },
+  "frames_summary": {
+    "body_pairs": {
+      "ArmSleeve_L": 0,
+      "ArmSleeve_R": 0,
+      "Jersey_Number27": 0,
+      "Shorts": 0,
+      "WristSweatband_L": 0,
+      "SportsWatch_R": 0
+    },
+    "minimum_elbow_mm": {
+      "ArmSleeve_L": 2.4,
+      "ArmSleeve_R": 2.3999
+    },
+    "accessory_vs_sleeve": {
+      "WristSweatband_L": 0,
+      "SportsWatch_R": 0
+    },
+    "peak_flexion_deg": {
+      "L": 113.078,
+      "R": 122.921
+    }
+  },
+  "detail_summary": {
+    "body_pairs": {
+      "ArmSleeve_L": 0,
+      "ArmSleeve_R": 0,
+      "Jersey_Number27": 0,
+      "Shorts": 0,
+      "WristSweatband_L": 0,
+      "SportsWatch_R": 0
+    },
+    "minimum_elbow_mm": {
+      "ArmSleeve_L": 2.3998,
+      "ArmSleeve_R": 2.3999
+    },
+    "accessory_vs_sleeve": {
+      "WristSweatband_L": 0,
+      "SportsWatch_R": 0
+    },
+    "peak_flexion_deg": {
+      "L": 113.078,
+      "R": 122.921
+    }
+  }
+}
